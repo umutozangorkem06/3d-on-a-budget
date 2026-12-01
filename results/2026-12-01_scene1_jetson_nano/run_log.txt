@@ -1,0 +1,6 @@
+providers in use: ['CUDAExecutionProvider', 'CPUExecutionProvider']
+images: 23 | temp before: 50.0 C
+run 1: mean_excl_first 1.688 s | first 1.842 | min 1.684 | max 1.692 | total 38.97 | temp 50.0 C
+run 2: mean_excl_first 1.684 s | first 1.681 | min 1.676 | max 1.707 | total 38.74 | temp 50.0 C
+run 3: mean_excl_first 1.689 s | first 1.683 | min 1.684 | max 1.693 | total 38.84 | temp 50.0 C
+MEAN_OF_MEANS 1.687 s  (range 1.684-1.689)  temp after 50.0 C
