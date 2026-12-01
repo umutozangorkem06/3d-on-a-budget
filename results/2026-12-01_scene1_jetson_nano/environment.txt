@@ -1,0 +1,10 @@
+date: 2026-12-01T02:58:47+00:00
+model: NVIDIA Jetson Nano 2GB Developer Kit
+l4t: # R32 (release), REVISION: 7.6, GCID: 38171779, BOARD: t210ref, EABI: aarch64, DATE: Tue Nov  5 07:46:14 UTC 2024
+jetpack: 4.6 (L4T R32.7.6)
+python: Python 3.6.9
+onnxruntime-gpu 1.10.0 ['TensorrtExecutionProvider', 'CUDAExecutionProvider', 'CPUExecutionProvider']
+cuda: 10.2
+nvpmodel: NVPM WARN: fan mode is not set! NV Power Mode: 5W NVPM ERROR: Error opening /sys/kernel/nvpmodel_emc_cap/emc_iso_cap: 13 NVPM ERROR: failed to read PARAM EMC: ARG MAX_FREQ: PATH /sys/kernel/nvpmodel_emc_cap/emc_iso_cap 
+onnx: opset15 fixed 1x3x518x518, CUDAExecutionProvider
+preproc: resize 518x518 bicubic, /255, imagenet mean/std
