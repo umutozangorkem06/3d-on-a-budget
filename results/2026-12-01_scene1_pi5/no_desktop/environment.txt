@@ -1,0 +1,13 @@
+date: 2026-12-01T01:54:31+00:00
+model: Raspberry Pi 5 Model B Rev 1.0
+os: Debian GNU/Linux 13 (trixie)
+kernel: 6.12.62+rpt-rpi-2712
+python: Python 3.13.5
+torch 2.14.1+cpu threads 4
+transformers 5.19.0
+pillow 12.3.0
+git: 4836d8783ccc252b677a2fcad94546800771991c
+mem: Mem:           4.0Gi       418Mi       1.4Gi        14Mi       2.3Gi       3.5Gi
+governor: ondemand
+desktop: lightdm stopped (systemctl stop lightdm), lightdm is-active=inactive
+load: 0.88 1.47 0.82 1/295 2734

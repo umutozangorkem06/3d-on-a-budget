@@ -12,13 +12,13 @@ Speed and memory are measured on a free Kaggle GPU, a laptop CPU, an NVIDIA Jets
 
 ## Results so far
 
-Scene 1 is 23 photos of a jug on a placemat. Full numbers and figures are in [results/2026-10-20_scene1](results/2026-10-20_scene1/).
+Scene 1 is 23 photos of a jug on a placemat. Full numbers and figures are in [results/2026-10-20_scene1](results/2026-10-20_scene1/), and the Raspberry Pi 5 runs are in [results/2026-12-01_scene1_pi5](results/2026-12-01_scene1_pi5/).
 
 | Model | Hardware | Time per photo |
 |---|---|---:|
 | VGGT-1B | Kaggle, Tesla T4 GPU | 0.77 s (17.67 s for all 23 in one pass) |
 | Depth Anything V2 Small | Laptop CPU, Intel Core Ultra 9 185H | 0.72 s |
-| Depth Anything V2 Small | Raspberry Pi 5 | next |
+| Depth Anything V2 Small | Raspberry Pi 5 CPU (4 GB) | 3.01 s |
 | Depth Anything V2 Small | Jetson Nano | next |
 | Depth Anything V2 Small | Raspberry Pi 5 + Hailo-8 | planned |
 | VGGT-1B + 3D Gaussian Splatting | Kaggle, Tesla T4 GPU | next |
@@ -30,7 +30,7 @@ Scene 1 is 23 photos of a jug on a placemat. Full numbers and figures are in [re
 ## Next
 
 - Train 3D Gaussian Splatting on Kaggle from the VGGT cameras, hold out a few photos and measure PSNR and SSIM.
-- Run Depth Anything V2 Small on the Raspberry Pi 5 and the Jetson Nano, then on the Hailo-8.
+- Run Depth Anything V2 Small on the Jetson Nano, then on the Hailo-8.
 - Turn the Depth Anything depth maps into point clouds using the VGGT cameras, align them to the VGGT cloud with ICP and measure the difference with Chamfer distance.
 - More scenes, and at least three timing runs for every measurement.
 

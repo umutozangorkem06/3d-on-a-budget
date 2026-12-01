@@ -1,0 +1,25 @@
+img_01.jpg: 3.02 s
+img_02.jpg: 3.02 s
+img_03.jpg: 3.02 s
+img_04.jpg: 3.00 s
+img_05.jpg: 3.01 s
+img_06.jpg: 3.01 s
+img_07.jpg: 3.00 s
+img_08.jpg: 3.01 s
+img_09.jpg: 3.00 s
+img_10.jpg: 3.03 s
+img_11.jpg: 3.03 s
+img_12.jpg: 3.01 s
+img_13.jpg: 3.03 s
+img_14.jpg: 3.01 s
+img_15.jpg: 3.03 s
+img_16.jpg: 3.01 s
+img_17.jpg: 3.02 s
+img_18.jpg: 3.00 s
+img_19.jpg: 3.03 s
+img_20.jpg: 3.03 s
+img_21.jpg: 3.03 s
+img_22.jpg: 3.04 s
+img_23.jpg: 3.06 s
+Images: 23
+Mean time per image (excluding first): 3.02 s
