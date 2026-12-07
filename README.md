@@ -67,3 +67,7 @@ On Kaggle: import `kaggle/vggt_scene1.ipynb`, turn on a GPU and internet access,
 - [Depth Anything V2 Small](https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf): Apache-2.0.
 - [VGGT-1B](https://huggingface.co/facebook/VGGT-1B): non-commercial licence. The weights are downloaded at run time and are not stored here.
 - [gsplat](https://github.com/nerfstudio-project/gsplat) for Gaussian Splatting: Apache-2.0.
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE). The models above are not part of it and keep their own licences.
