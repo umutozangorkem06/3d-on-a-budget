@@ -41,7 +41,6 @@ Scene 1 is 23 photos of a jug on a placemat. Full numbers and figures are in [re
 - `depth_figure.py`: the photo / Depth Anything / VGGT comparison figure
 - `pointcloud_figure.py`: renders the VGGT point cloud at two confidence thresholds
 - `kaggle/vggt_scene1.ipynb`: VGGT-1B on Kaggle (timing, point cloud, cameras)
-- `notes/`: supervisor meeting notes
 - `results/`: one folder per experiment
 
 ## Running
